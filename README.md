@@ -1,4 +1,4 @@
-# 🩺 Diabetes Prediction — PIMA Indians Dataset
+# Diabetes Prediction System using SVM classifier
 
 An end-to-end machine learning project that trains a **Support Vector Machine (SVM)**
 classifier to predict whether a patient is diabetic or non-diabetic, based on 8
@@ -6,7 +6,7 @@ diagnostic measurements.
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 diabetes_prediction/
@@ -36,7 +36,7 @@ diabetes_prediction/
 
 ---
 
-## 📊 Dataset
+## Dataset
 
 | Property        | Details                                |
 |-----------------|----------------------------------------|
@@ -95,7 +95,7 @@ Persist model + scaler (.pkl)
 
 ---
 
-## 📈 Results
+## Results
 
 | Metric           | Value     |
 |------------------|-----------|
@@ -107,7 +107,7 @@ Persist model + scaler (.pkl)
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ### 1. Install dependencies
 
@@ -138,7 +138,7 @@ print("Diabetic" if result[0] == 1 else "Non-Diabetic")
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Library       | Version  | Purpose                        |
 |---------------|----------|--------------------------------|
