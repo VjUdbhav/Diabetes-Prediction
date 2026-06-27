@@ -62,7 +62,7 @@ diabetes_prediction/
 
 ---
 
-## 🔧 Pipeline
+## Pipeline
 
 ```
 Load CSV
